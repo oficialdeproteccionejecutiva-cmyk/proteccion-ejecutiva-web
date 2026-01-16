@@ -1,0 +1,16 @@
+# Cloudflare Pages - Archivo de Redirecciones
+# https://developers.cloudflare.com/pages/platform/redirects
+
+# Redirigir dominio con www a sin www
+https://www.proteccionejecutiva.com/* https://proteccionejecutiva.com/:splat 301!
+https://www.proteccionejecutiva.pro/* https://proteccionejecutiva.com/:splat 301!
+
+# Redirigir dominio .pro al .com principal
+https://proteccionejecutiva.pro/* https://proteccionejecutiva.com/:splat 301!
+http://proteccionejecutiva.pro/* https://proteccionejecutiva.com/:splat 301!
+
+# Forzar HTTPS (Cloudflare lo hace automáticamente, pero por seguridad)
+http://proteccionejecutiva.com/* https://proteccionejecutiva.com/:splat 301!
+
+# Redirecciones para URLs limpias (SPA behavior)
+/*    /index.html   200
